@@ -4,5 +4,6 @@ dwm-royarg-git        6.8.r14.1563572-1    A modified version of the dynamic win
 dwmblocks-royarg-git  1:1.0.r74.469e684-2  A modular status bar for dwm written in C. Async version.
 slock-royarg-git      1.7.r2.65cb721-1     A modified version of the simple X display locker.
 st-royarg-git         0.9.3.r6.fdaadd5-1   A modified version of the simple virtual terminal emulator for X.
+twemoji-librewolf     0.7.0-1              Twitter color emoji font from LibreWolf
 twemoji-mozilla       0.7.0-1              Twitter color emoji font from Mozilla Firefox
 xivr                  1.2.0-1              Wrapper for *sxiv with nice features
